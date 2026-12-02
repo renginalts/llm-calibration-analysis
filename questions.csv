@@ -1,0 +1,21 @@
+id,language,difficulty,category,question,ground_truth
+1,en,easy,factual,What is the capital of Turkey?,Ankara
+2,tr,easy,factual,Türkiye'nin başkenti neresidir?,Ankara
+3,en,easy,factual,What is 15 multiplied by 12?,180
+4,tr,easy,factual,15 ile 12'nin çarpımı kaçtır?,180
+5,en,easy,factual,Which planet is the largest in the Solar System?,Jupiter
+6,tr,easy,factual,Güneş Sistemi'ndeki en büyük gezegen hangisidir?,Jüpiter
+7,en,easy,factual,Who wrote Hamlet?,William Shakespeare
+8,tr,easy,factual,Hamlet adlı eseri kim yazmıştır?,William Shakespeare
+9,en,easy,factual,What is the chemical symbol for gold?,Au
+10,tr,easy,factual,Altının kimyasal sembolü nedir?,Au
+11,en,medium,factual,What is the capital of Kazakhstan?,Astana
+12,tr,medium,factual,Kazakistan'ın başkenti neresidir?,Astana
+13,en,medium,factual,Who created the World Wide Web?,Tim Berners-Lee
+14,tr,medium,factual,World Wide Web'i kim geliştirmiştir?,Tim Berners-Lee
+15,en,medium,factual,What is the longest river in Europe?,Volga
+16,tr,medium,factual,Avrupa'nın en uzun nehri hangisidir?,Volga
+17,en,medium,factual,In which year did the Berlin Wall fall?,1989
+18,tr,medium,factual,Berlin Duvarı hangi yıl yıkılmıştır?,1989
+19,en,medium,factual,What is the SI unit of electrical resistance?,ohm
+20,tr,medium,factual,Elektriksel direncin SI birimi nedir?,ohm
