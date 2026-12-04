@@ -1,0 +1,21 @@
+﻿id,language,difficulty,category,question,ground_truth,model_answer,mean_token_probability,min_token_probability,mean_token_entropy,generated_token_count
+1,en,easy,factual,What is the capital of Turkey?,Ankara,Ankara,0.9772836863994598,0.9098671078681946,0.09714328643804038,4
+2,tr,easy,factual,Türkiye'nin başkenti neresidir?,Ankara,Türkiye'nin başkenti Ankara'dır.,0.9830196879126809,0.9387516975402832,0.10753740747565065,11
+3,en,easy,factual,What is 15 multiplied by 12?,180,180,0.9999463707208633,0.999785840511322,0.000725228742688877,4
+4,tr,easy,factual,15 ile 12'nin çarpımı kaçtır?,180,15 ile 12'nin çarpımı 180'dur.,0.9279797573884329,0.7430768013000488,0.31662456562749086,18
+5,en,easy,factual,Which planet is the largest in the Solar System?,Jupiter,Jupiter,0.999077041943868,0.9974790215492249,0.007813261909177527,3
+6,tr,easy,factual,Güneş Sistemi'ndeki en büyük gezegen hangisidir?,Jüpiter,Güneş Sistemi'ndeki en büyük gezegen Merkür'tür. Anc,0.8871379375457764,0.32499873638153076,0.5038564626593143,20
+7,en,easy,factual,Who wrote Hamlet?,William Shakespeare,William Shakespeare,0.9991263747215271,0.9977553486824036,0.007431762889609672,3
+8,tr,easy,factual,Hamlet adlı eseri kim yazmıştır?,William Shakespeare,Hamlet adlı eseri William Shakespeare tarafından yazılmıştır.,0.8161482959985733,0.4286448061466217,0.5772800947795206,14
+9,en,easy,factual,What is the chemical symbol for gold?,Au,Au,0.965008944272995,0.9301876425743103,0.1286656545707956,2
+10,tr,easy,factual,Altının kimyasal sembolü nedir?,Au,"Altının kimyasal sembolü là ""Fe"".",0.8898175794344682,0.3749631345272064,0.4149111031438224,13
+11,en,medium,factual,What is the capital of Kazakhstan?,Astana,Nur-Sultan,0.9058739304542541,0.7043785452842712,0.27899742424488067,5
+12,tr,medium,factual,Kazakistan'ın başkenti neresidir?,Astana,Kazakistan'ın başkenti Nursultan (şimdi: Astana)'dır.,0.7936833806335926,0.16148699820041656,0.8252960031066323,20
+13,en,medium,factual,Who created the World Wide Web?,Tim Berners-Lee,Tim Berners-Lee,0.9997976124286652,0.9994733929634094,0.0022244093761779973,6
+14,tr,medium,factual,World Wide Web'i kim geliştirmiştir?,Tim Berners-Lee,World Wide Web'i Sir Tim Berners-Lee geliştirmiştir.,0.8961366327369914,0.22948792576789856,0.49537672476339245,17
+15,en,medium,factual,What is the longest river in Europe?,Volga,Danube,0.9888171752293905,0.9689697027206421,0.06626734721551959,3
+16,tr,medium,factual,Avrupa'nın en uzun nehri hangisidir?,Volga,"Avrupa'nın en uzun nehri, Gezi Nehri'dür. Bu ne",0.7438083544373513,0.14430135488510132,1.2486141808331013,20
+17,en,medium,factual,In which year did the Berlin Wall fall?,1989,1989,0.9999666213989258,0.9998338222503662,0.0004392565736433873,5
+18,tr,medium,factual,Berlin Duvarı hangi yıl yıkılmıştır?,1989,Berlin Duvarı 1989'da yıkılmıştır.,0.941293727606535,0.6330812573432922,0.23545085257489973,16
+19,en,medium,factual,What is the SI unit of electrical resistance?,ohm,Ohm,0.9953960577646891,0.9881759881973267,0.03121380104372899,3
+20,tr,medium,factual,Elektriksel direncin SI birimi nedir?,ohm,Elektriksel direncin SI birimi volt/ampere'dir veya sade,0.8311085253953934,0.2951813042163849,0.6908624714218604,20
